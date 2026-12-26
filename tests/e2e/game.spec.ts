@@ -441,6 +441,10 @@ test.describe.serial('ASHEN OATH — Subpath Browser E2E Verification', () => {
       const initialTel = await waitForScene(page, 'GameScene', 20_000);
       expect(initialTel.roomId).toBe('fv_outskirts');
 
+      // Use compact viewport during high-tick software-rasterized CI loop to reduce compositor overhead,
+      // then restore full 1280x720 before capturing the EndingScene screenshot.
+      await page.setViewportSize({ width: 480, height: 270 });
+
       const seed = initialTel.seed ?? 1337;
       const agent = new AiAgent({
         policy: 'Speedrunner',
@@ -588,12 +592,19 @@ test.describe.serial('ASHEN OATH — Subpath Browser E2E Verification', () => {
         };
 
         const input = agent.decideInput(obs);
+        if (obs.tick > 0 && obs.tick % 2000 === 0) {
+          console.log(
+            `[Test 3] tick=${obs.tick} room=${obs.currentRoom.id} abilities=${obs.self.abilities.join(',') || 'none'} bosses=${obs.discoveredGraph.defeatedBosses.join(',') || 'none'}`,
+          );
+        }
         await keyboard.applyInput(page, input);
         await page.clock.runFor(16);
       }
 
       await keyboard.releaseAll(page);
       expect(completed).toBe(true);
+
+      await page.setViewportSize({ width: 1280, height: 720 });
 
       // Advance clock past GameScene's 480ms fadeOut delayedCall to reach EndingScene
       for (let i = 0; i < 60; i += 1) {
