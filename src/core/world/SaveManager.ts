@@ -8,7 +8,8 @@ export const SAVE_SCHEMA_VERSION = 1;
 
 export interface StorageAdapter {
   getItem(key: string): string | null;
-  setItem(key: string, value: string): void;
+  /** Return false when a write is available only for this session. */
+  setItem(key: string, value: string): void | boolean;
   removeItem(key: string): void;
 }
 
@@ -127,7 +128,10 @@ export class SaveManager {
         this.storage.setItem(SAVE_BACKUP_KEY, existingPrimary);
       }
     }
-    this.storage.setItem(SAVE_PRIMARY_KEY, serialized);
+    if (this.storage.setItem(SAVE_PRIMARY_KEY, serialized) === false) {
+      // The pause menu reports success only when the primary write succeeded.
+      throw new Error('Save is only available in memory.');
+    }
     // Ensure backup exists even on the very first save.
     if (!this.storage.getItem(SAVE_BACKUP_KEY)) {
       this.storage.setItem(SAVE_BACKUP_KEY, serialized);

@@ -25,8 +25,10 @@ function clamp01(value: unknown, fallback: number): number {
 
 export class BrowserStorageAdapter implements StorageAdapter {
   private readonly memoryFallback = new Map<string, string>();
+  private readonly pending = new Set<string>();
 
   getItem(key: string): string | null {
+    if (this.pending.has(key)) return this.memoryFallback.get(key) ?? null;
     try {
       if (typeof window !== 'undefined' && window.localStorage) {
         return window.localStorage.getItem(key);
@@ -37,19 +39,24 @@ export class BrowserStorageAdapter implements StorageAdapter {
     return this.memoryFallback.get(key) ?? null;
   }
 
-  setItem(key: string, value: string): void {
+  setItem(key: string, value: string): boolean {
     this.memoryFallback.set(key, value);
     try {
       if (typeof window !== 'undefined' && window.localStorage) {
         window.localStorage.setItem(key, value);
+        this.pending.delete(key);
+        return true;
       }
     } catch {
-      // Ignore quota/security exceptions cleanly
+      // Quota failures can leave a readable but stale value on disk.
     }
+    this.pending.add(key);
+    return false;
   }
 
   removeItem(key: string): void {
     this.memoryFallback.delete(key);
+    this.pending.delete(key);
     try {
       if (typeof window !== 'undefined' && window.localStorage) {
         window.localStorage.removeItem(key);
