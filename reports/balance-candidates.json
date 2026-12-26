@@ -1,0 +1,84 @@
+{
+  "generatedAtIso": "2026-12-25T15:49:38.815Z",
+  "readOnlyNotice": "AI Game Balancer is strictly read-only. Candidates are proposed for offline evaluation and NEVER overwrite src/core/config/balance.ts automatically.",
+  "baselineCompletionRatePct": 81.17,
+  "candidates": [
+    {
+      "id": "cand_novice_heal_and_hit_invuln",
+      "rank": 1,
+      "targetIssue": "Novice win rate below 15% target band",
+      "rationale": "Slightly widening hit invulnerability and faster heal application helps reactive/Novice players recover without altering skilled frame discipline.",
+      "proposedOverrides": {
+        "player": {
+          "hitInvulnTicks": 30,
+          "healApplyTick": 18,
+          "baseHealCharges": 4
+        }
+      },
+      "expectedEffect": "Raises Novice completion rate into 15%..65% band while preserving boss threat.",
+      "evidenceMetrics": {
+        "noviceWinRatePct": 13.33,
+        "noviceAvgDeaths": 15.55
+      }
+    },
+    {
+      "id": "cand_boss_phase2_telegraph_clarity",
+      "rank": 2,
+      "targetIssue": "Boss Phase 2 telegraph & counterplay pacing",
+      "rationale": "Testing +5% boss HP alongside 1.05x telegraph clarity gives players cleaner visual/audio reads in Phase 2.",
+      "proposedOverrides": {
+        "bosses": {
+          "crimson_paladin": {
+            "maxHp": 445,
+            "telegraphScale": 1.05
+          },
+          "ashen_king": {
+            "maxHp": 675,
+            "telegraphScale": 1.05
+          }
+        }
+      },
+      "expectedEffect": "Preserves TTK within 20s..120s while rewarding deliberate parry/dodge timing.",
+      "evidenceMetrics": {
+        "crimsonPaladinTtkMeanSec": 23.87,
+        "ashenKingTtkMeanSec": 70.24
+      }
+    },
+    {
+      "id": "cand_stamina_pressure_experiment",
+      "rank": 3,
+      "targetIssue": "Stamina discipline differentiation",
+      "rationale": "Moderately increasing heavy attack stamina cost (28 -> 32) tests whether stamina reserve management separates Aggressive from Conservative builds.",
+      "proposedOverrides": {
+        "combat": {
+          "heavyAttack": {
+            "stamina": 32
+          }
+        }
+      },
+      "expectedEffect": "Encourages deliberate light/heavy weave without penalizing traversal.",
+      "evidenceMetrics": {
+        "avgStaminaDepletions": 2.82,
+        "avgGuardBreaks": 0,
+        "aggressiveWinRatePct": 98.75
+      }
+    },
+    {
+      "id": "cand_traversal_pace_tuning",
+      "rank": 4,
+      "targetIssue": "Speedrunner completion duration pacing",
+      "rationale": "Adjusting Shadow Dash cooldown (36 -> 30) or base run speed slightly tunes traversal cadence toward the 60s..240s target band.",
+      "proposedOverrides": {
+        "combat": {
+          "shadowDash": {
+            "cooldown": 30
+          }
+        }
+      },
+      "expectedEffect": "Improves backtrack & bridge traversal flow.",
+      "evidenceMetrics": {
+        "speedrunnerAvgDurationSec": 251.69
+      }
+    }
+  ]
+}

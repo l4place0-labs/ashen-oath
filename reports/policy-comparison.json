@@ -1,0 +1,269 @@
+{
+  "generatedAtIso": "2026-12-25T15:47:01.493Z",
+  "masterSeed": 1001,
+  "paramVariantId": "default",
+  "canonicalPolicy": "Speedrunner",
+  "canonical13StepChain": {
+    "passed": true,
+    "steps": [
+      {
+        "step": 1,
+        "label": "New Game (fv_outskirts)",
+        "tick": 0
+      },
+      {
+        "step": 2,
+        "label": "Discover fv_crossroads",
+        "tick": 284
+      },
+      {
+        "step": 3,
+        "label": "Discover ac_sanctuary",
+        "tick": 710
+      },
+      {
+        "step": 4,
+        "label": "Traverse Cathedral (cc_nave -> cc_cloister -> cc_belfry -> cc_boss_altar)",
+        "tick": 2364
+      },
+      {
+        "step": 5,
+        "label": "Defeat Crimson Paladin",
+        "tick": 4222
+      },
+      {
+        "step": 6,
+        "label": "Unlock Shadow Dash",
+        "tick": 4222
+      },
+      {
+        "step": 7,
+        "label": "Backtrack & descend into cat_descent",
+        "tick": 5878
+      },
+      {
+        "step": 8,
+        "label": "Unlock Ashen Leap at cat_shrine",
+        "tick": 7533
+      },
+      {
+        "step": 9,
+        "label": "Ascend back to ac_sanctuary & reach ak_bridge",
+        "tick": 8027
+      },
+      {
+        "step": 10,
+        "label": "Cross ak_bridge to ak_courtyard",
+        "tick": 8924
+      },
+      {
+        "step": 11,
+        "label": "Enter ak_throne (BOSS_STARTED: ashen_king)",
+        "tick": 9213
+      },
+      {
+        "step": 12,
+        "label": "Defeat Ashen King",
+        "tick": 12678
+      },
+      {
+        "step": 13,
+        "label": "Trigger GAME_COMPLETED ending",
+        "tick": 12738
+      }
+    ]
+  },
+  "policies": [
+    {
+      "policy": "Conservative",
+      "completed": true,
+      "endingType": "normal",
+      "softlocked": false,
+      "totalTicks": 12185,
+      "durationSeconds": 203.08,
+      "deaths": 0,
+      "roomsDiscovered": 14,
+      "collectedRelics": [
+        "relic_crimson_heart"
+      ],
+      "loreReadCount": 0,
+      "unlockedShortcuts": [
+        "sc_cathedral_gate",
+        "sc_castle_gate"
+      ],
+      "abilitiesUnlocked": [
+        "shadow_dash",
+        "ashen_leap"
+      ],
+      "defeatedBosses": [
+        "crimson_paladin",
+        "ashen_king"
+      ],
+      "damageTaken": 104,
+      "damageDealt": 3014,
+      "healsUsed": 1,
+      "parriesLanded": 0,
+      "staminaDepletions": 0,
+      "guardBreaks": 0,
+      "totalRoomTransitions": 19,
+      "backtrackEfficiency": 0.7368,
+      "enemiesDefeated": 25,
+      "mctsInvocations": 235,
+      "bossTtkTicks": {
+        "crimson_paladin": 1466,
+        "ashen_king": 2750
+      },
+      "finalStateHash": "d868d4b4"
+    },
+    {
+      "policy": "Aggressive",
+      "completed": true,
+      "endingType": "normal",
+      "softlocked": false,
+      "totalTicks": 12528,
+      "durationSeconds": 208.8,
+      "deaths": 0,
+      "roomsDiscovered": 14,
+      "collectedRelics": [],
+      "loreReadCount": 0,
+      "unlockedShortcuts": [],
+      "abilitiesUnlocked": [
+        "shadow_dash",
+        "ashen_leap"
+      ],
+      "defeatedBosses": [
+        "crimson_paladin",
+        "ashen_king"
+      ],
+      "damageTaken": 140,
+      "damageDealt": 3188,
+      "healsUsed": 1,
+      "parriesLanded": 0,
+      "staminaDepletions": 0,
+      "guardBreaks": 0,
+      "totalRoomTransitions": 20,
+      "backtrackEfficiency": 0.7,
+      "enemiesDefeated": 26,
+      "mctsInvocations": 264,
+      "bossTtkTicks": {
+        "crimson_paladin": 1498,
+        "ashen_king": 3457
+      },
+      "finalStateHash": "c0f5834c"
+    },
+    {
+      "policy": "Explorer",
+      "completed": true,
+      "endingType": "true_ember",
+      "softlocked": false,
+      "totalTicks": 12906,
+      "durationSeconds": 215.1,
+      "deaths": 0,
+      "roomsDiscovered": 15,
+      "collectedRelics": [
+        "relic_crimson_heart",
+        "relic_ember_flask"
+      ],
+      "loreReadCount": 10,
+      "unlockedShortcuts": [
+        "sc_cathedral_gate",
+        "sc_castle_gate"
+      ],
+      "abilitiesUnlocked": [
+        "shadow_dash",
+        "ashen_leap"
+      ],
+      "defeatedBosses": [
+        "crimson_paladin",
+        "ashen_king"
+      ],
+      "damageTaken": 38,
+      "damageDealt": 2956,
+      "healsUsed": 0,
+      "parriesLanded": 0,
+      "staminaDepletions": 0,
+      "guardBreaks": 0,
+      "totalRoomTransitions": 22,
+      "backtrackEfficiency": 0.6818,
+      "enemiesDefeated": 24,
+      "mctsInvocations": 213,
+      "bossTtkTicks": {
+        "crimson_paladin": 1285,
+        "ashen_king": 2569
+      },
+      "finalStateHash": "a20b6894"
+    },
+    {
+      "policy": "Speedrunner",
+      "completed": true,
+      "endingType": "normal",
+      "softlocked": false,
+      "totalTicks": 12738,
+      "durationSeconds": 212.3,
+      "deaths": 0,
+      "roomsDiscovered": 13,
+      "collectedRelics": [],
+      "loreReadCount": 0,
+      "unlockedShortcuts": [],
+      "abilitiesUnlocked": [
+        "shadow_dash",
+        "ashen_leap"
+      ],
+      "defeatedBosses": [
+        "crimson_paladin",
+        "ashen_king"
+      ],
+      "damageTaken": 290,
+      "damageDealt": 2674,
+      "healsUsed": 4,
+      "parriesLanded": 0,
+      "staminaDepletions": 0,
+      "guardBreaks": 0,
+      "totalRoomTransitions": 18,
+      "backtrackEfficiency": 0.7222,
+      "enemiesDefeated": 17,
+      "mctsInvocations": 285,
+      "bossTtkTicks": {
+        "crimson_paladin": 1858,
+        "ashen_king": 3465
+      },
+      "finalStateHash": "5203c15d"
+    },
+    {
+      "policy": "Novice",
+      "completed": true,
+      "endingType": "normal",
+      "softlocked": false,
+      "totalTicks": 20491,
+      "durationSeconds": 341.52,
+      "deaths": 2,
+      "roomsDiscovered": 14,
+      "collectedRelics": [],
+      "loreReadCount": 0,
+      "unlockedShortcuts": [],
+      "abilitiesUnlocked": [
+        "shadow_dash",
+        "ashen_leap"
+      ],
+      "defeatedBosses": [
+        "crimson_paladin",
+        "ashen_king"
+      ],
+      "damageTaken": 874,
+      "damageDealt": 4090,
+      "healsUsed": 11,
+      "parriesLanded": 2,
+      "staminaDepletions": 0,
+      "guardBreaks": 0,
+      "totalRoomTransitions": 22,
+      "backtrackEfficiency": 0.6364,
+      "enemiesDefeated": 26,
+      "mctsInvocations": 638,
+      "bossTtkTicks": {
+        "crimson_paladin": 1170,
+        "ashen_king": 5144
+      },
+      "finalStateHash": "45918e71"
+    }
+  ]
+}

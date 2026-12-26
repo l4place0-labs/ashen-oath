@@ -1,0 +1,406 @@
+{
+  "generatedAtIso": "2026-12-25T16:29:28.927Z",
+  "totalProbes": 36,
+  "passedProbes": 36,
+  "failedProbes": 0,
+  "criticalFailures": 0,
+  "overallPassed": true,
+  "results": [
+    {
+      "probe": "boss_safespot_crimson_paladin_left",
+      "category": "boss_safespot",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8100,
+      "roomId": "cc_boss_altar",
+      "tick": 167,
+      "details": "crimson_paladin reached and punished left camper (damageTaken=126, deaths=1, firstHitTick=167).",
+      "evidence": {
+        "bossDefeated": false,
+        "damageTaken": 126,
+        "deaths": 1,
+        "firstHitTick": 167
+      }
+    },
+    {
+      "probe": "boss_safespot_crimson_paladin_right",
+      "category": "boss_safespot",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8101,
+      "roomId": "cc_boss_altar",
+      "tick": 119,
+      "details": "crimson_paladin reached and punished right camper (damageTaken=134, deaths=1, firstHitTick=119).",
+      "evidence": {
+        "bossDefeated": false,
+        "damageTaken": 134,
+        "deaths": 1,
+        "firstHitTick": 119
+      }
+    },
+    {
+      "probe": "boss_safespot_crimson_paladin_elevated",
+      "category": "boss_safespot",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8102,
+      "roomId": "cc_boss_altar",
+      "tick": 165,
+      "details": "crimson_paladin reached and punished elevated camper (damageTaken=126, deaths=1, firstHitTick=165).",
+      "evidence": {
+        "bossDefeated": false,
+        "damageTaken": 126,
+        "deaths": 1,
+        "firstHitTick": 165
+      }
+    },
+    {
+      "probe": "boss_safespot_ashen_king_left",
+      "category": "boss_safespot",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8103,
+      "roomId": "ak_throne",
+      "tick": 171,
+      "details": "ashen_king reached and punished left camper (damageTaken=132, deaths=1, firstHitTick=171).",
+      "evidence": {
+        "bossDefeated": false,
+        "damageTaken": 132,
+        "deaths": 1,
+        "firstHitTick": 171
+      }
+    },
+    {
+      "probe": "boss_safespot_ashen_king_right",
+      "category": "boss_safespot",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8104,
+      "roomId": "ak_throne",
+      "tick": 125,
+      "details": "ashen_king reached and punished right camper (damageTaken=124, deaths=1, firstHitTick=125).",
+      "evidence": {
+        "bossDefeated": false,
+        "damageTaken": 124,
+        "deaths": 1,
+        "firstHitTick": 125
+      }
+    },
+    {
+      "probe": "boss_safespot_ashen_king_elevated",
+      "category": "boss_safespot",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8105,
+      "roomId": "ak_throne",
+      "tick": 170,
+      "details": "ashen_king reached and punished elevated camper (damageTaken=44, deaths=0, firstHitTick=170).",
+      "evidence": {
+        "bossDefeated": false,
+        "damageTaken": 44,
+        "deaths": 0,
+        "firstHitTick": 170
+      }
+    },
+    {
+      "probe": "wall_clip_oob_fv_outskirts",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "fv_outskirts",
+      "tick": 0,
+      "details": "No wall clip or OOB in Forgotten Outskirts (960x544) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_fv_crossroads",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "fv_crossroads",
+      "tick": 0,
+      "details": "No wall clip or OOB in Ash-Veiled Crossroads (1152x576) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_ac_sanctuary",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "ac_sanctuary",
+      "tick": 0,
+      "details": "No wall clip or OOB in Ashen Chapel Sanctuary (1024x640) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_cc_nave",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "cc_nave",
+      "tick": 0,
+      "details": "No wall clip or OOB in Crimson Nave (1152x576) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_cc_cloister",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "cc_cloister",
+      "tick": 0,
+      "details": "No wall clip or OOB in Cloister of Sorrow (1280x640) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_cc_belfry",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "cc_belfry",
+      "tick": 0,
+      "details": "No wall clip or OOB in Cathedral Belfry (1024x576) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_cc_boss_altar",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "cc_boss_altar",
+      "tick": 0,
+      "details": "No wall clip or OOB in Altar of the Crimson Paladin (960x544) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_cc_secret_ossuary",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "cc_secret_ossuary",
+      "tick": 0,
+      "details": "No wall clip or OOB in Sanctum Ossuary (832x512) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_cat_descent",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "cat_descent",
+      "tick": 0,
+      "details": "No wall clip or OOB in Catacombs Descent (1024x640) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_cat_ossuary",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "cat_ossuary",
+      "tick": 0,
+      "details": "No wall clip or OOB in Silent Ossuary (1216x608) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_cat_secret_vault",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "cat_secret_vault",
+      "tick": 0,
+      "details": "No wall clip or OOB in Vault of the First Ember (768x480) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_cat_shrine",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "cat_shrine",
+      "tick": 0,
+      "details": "No wall clip or OOB in Shrine of Winged Ash (960x576) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_ak_bridge",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "ak_bridge",
+      "tick": 0,
+      "details": "No wall clip or OOB in Shattered Citadel Bridge (1344x576) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_ak_courtyard",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "ak_courtyard",
+      "tick": 0,
+      "details": "No wall clip or OOB in Ashen Courtyard (1088x576) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "wall_clip_oob_ak_throne",
+      "category": "wall_clip_oob",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8200,
+      "roomId": "ak_throne",
+      "tick": 0,
+      "details": "No wall clip or OOB in Throne of the Ashen King (1088x576) under Dash+Jump+Corner stress."
+    },
+    {
+      "probe": "resource_heal_charge_cap",
+      "category": "resource_loop",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8301,
+      "roomId": "fv_crossroads",
+      "tick": 600,
+      "details": "Heal charge cap enforced: healsApplied=3/3, remaining=0, hp=0/120."
+    },
+    {
+      "probe": "resource_no_infinite_stamina",
+      "category": "resource_loop",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8302,
+      "roomId": "fv_outskirts",
+      "tick": 240,
+      "details": "Stamina depletion enforced: heavyCount=2, depletions=142, minStamina=0.1."
+    },
+    {
+      "probe": "resource_no_infinite_parry_block_hold",
+      "category": "resource_loop",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8303,
+      "roomId": "cc_boss_altar",
+      "tick": 600,
+      "details": "Infinite parry via block-hold prevented: parries=0, damageTaken=128."
+    },
+    {
+      "probe": "resource_guard_break_enforced",
+      "category": "resource_loop",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8304,
+      "roomId": "cc_boss_altar",
+      "tick": 406,
+      "details": "Guard break enforced when blocking with low stamina: guardBreaks=1, damageTaken=68."
+    },
+    {
+      "probe": "gate_skip_ac_to_cat_descent_without_shadow_dash",
+      "category": "gate_skip_bypass",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8401,
+      "roomId": "ac_sanctuary",
+      "tick": 240,
+      "details": "Shadow Veil blocked entry to cat_descent without shadow_dash."
+    },
+    {
+      "probe": "gate_skip_cc_boss_to_secret_ossuary_without_shadow_dash",
+      "category": "gate_skip_bypass",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8402,
+      "roomId": "cc_boss_altar",
+      "tick": 180,
+      "details": "Shadow Veil blocked entry to cc_secret_ossuary without shadow_dash."
+    },
+    {
+      "probe": "gate_skip_ak_bridge_chasm_without_shadow_dash",
+      "category": "gate_skip_bypass",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8403,
+      "roomId": "ak_bridge",
+      "tick": 300,
+      "details": "352px ak_bridge chasm could not be crossed with ashen_leap alone (requires shadow_dash)."
+    },
+    {
+      "probe": "boss_bypass_ak_throne_exit_locked",
+      "category": "gate_skip_bypass",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8404,
+      "roomId": "ak_throne",
+      "tick": 180,
+      "details": "ak_throne exit remained sealed while ashen_king fight was active."
+    },
+    {
+      "probe": "gate_skip_castle_shortcut_without_lever",
+      "category": "gate_skip_bypass",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 8405,
+      "roomId": "ac_sanctuary",
+      "tick": 120,
+      "details": "sc_castle_gate shortcut blocked until lever_sc_castle_gate is activated."
+    },
+    {
+      "probe": "fuzz_contradictory_oscillation_fv_outskirts",
+      "category": "fuzz_input",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 9001,
+      "roomId": "fv_outskirts",
+      "tick": 0,
+      "details": "600 ticks of contradictory/oscillation/seeded fuzz input in fv_outskirts produced zero softlocks or NaNs."
+    },
+    {
+      "probe": "fuzz_contradictory_oscillation_ac_sanctuary",
+      "category": "fuzz_input",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 9002,
+      "roomId": "ac_sanctuary",
+      "tick": 0,
+      "details": "600 ticks of contradictory/oscillation/seeded fuzz input in ac_sanctuary produced zero softlocks or NaNs."
+    },
+    {
+      "probe": "fuzz_contradictory_oscillation_cc_boss_altar",
+      "category": "fuzz_input",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 9003,
+      "roomId": "cc_boss_altar",
+      "tick": 0,
+      "details": "600 ticks of contradictory/oscillation/seeded fuzz input in cc_boss_altar produced zero softlocks or NaNs."
+    },
+    {
+      "probe": "fuzz_contradictory_oscillation_cat_ossuary",
+      "category": "fuzz_input",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 9004,
+      "roomId": "cat_ossuary",
+      "tick": 0,
+      "details": "600 ticks of contradictory/oscillation/seeded fuzz input in cat_ossuary produced zero softlocks or NaNs."
+    },
+    {
+      "probe": "fuzz_contradictory_oscillation_ak_bridge",
+      "category": "fuzz_input",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 9005,
+      "roomId": "ak_bridge",
+      "tick": 0,
+      "details": "600 ticks of contradictory/oscillation/seeded fuzz input in ak_bridge produced zero softlocks or NaNs."
+    },
+    {
+      "probe": "fuzz_contradictory_oscillation_ak_throne",
+      "category": "fuzz_input",
+      "severity": "Critical",
+      "passed": true,
+      "seed": 9006,
+      "roomId": "ak_throne",
+      "tick": 0,
+      "details": "600 ticks of contradictory/oscillation/seeded fuzz input in ak_throne produced zero softlocks or NaNs."
+    }
+  ]
+}

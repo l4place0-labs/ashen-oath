@@ -1,0 +1,52 @@
+{
+  "generatedAt": "2026-12-25T16:31:55.447Z",
+  "baseUrl": "http://127.0.0.1:4173/ashen-oath/",
+  "passed": true,
+  "assetsLoadedCount": 30,
+  "subpathAssetsVerified": 31,
+  "consoleErrorsCount": 0,
+  "pageErrorsCount": 0,
+  "failedRequestsCount": 0,
+  "playthroughDurationMs": 96075,
+  "playthroughTicks": 12219,
+  "endingType": "normal",
+  "abilitiesUnlocked": [
+    "shadow_dash",
+    "ashen_leap"
+  ],
+  "screenshots": [
+    "reports/screenshots/01-main-menu.png",
+    "reports/screenshots/02-gameplay-hud.png",
+    "reports/screenshots/03-pause-map-qa.png",
+    "reports/screenshots/04-ending-screen.png"
+  ],
+  "tests": [
+    {
+      "name": "Test 1 — Boot, Subpath Asset Loading, Main Menu, Logo & Audio Unlock",
+      "passed": true,
+      "durationMs": 1931,
+      "details": {
+        "assetsLoadedCount": 30,
+        "subpathAssetsVerified": 31
+      }
+    },
+    {
+      "name": "Test 2 — New Game, Controls, HUD, Pause/Map/QA Panel, Save & Refresh Continue, Resize",
+      "passed": true,
+      "durationMs": 3938
+    },
+    {
+      "name": "Test 3 — Drift-Safe Authentic-Input Full Browser Playthrough to EndingScene",
+      "passed": true,
+      "durationMs": 101625,
+      "details": {
+        "playthroughTicks": 12219,
+        "endingType": "normal",
+        "abilitiesUnlocked": [
+          "shadow_dash",
+          "ashen_leap"
+        ]
+      }
+    }
+  ]
+}

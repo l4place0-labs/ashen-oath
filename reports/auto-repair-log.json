@@ -1,0 +1,69 @@
+{
+  "generatedAtIso": "2026-12-25T15:50:30.484Z",
+  "maxRounds": 3,
+  "roundsExecuted": 3,
+  "finalStatus": "ALL_CLEAR",
+  "rounds": [
+    {
+      "round": 1,
+      "mode": "baseline_audit",
+      "runsExecuted": 80,
+      "adversarialProbesExecuted": 36,
+      "hardInvariantViolations": 0,
+      "criticalAdversarialFailures": 0,
+      "softConstraintFailures": 0,
+      "clusters": [],
+      "actionsTaken": [
+        "Executed 80 Monte Carlo runs (baseSeed=2000) and 36 adversarial probes.",
+        "Evaluated 12 Design Oracle metrics (completionRate=82.5%, softlockRate=0%).",
+        "Zero hard invariants, critical adversarial exploits, or soft constraint deviations detected."
+      ],
+      "passedGate": true
+    },
+    {
+      "round": 2,
+      "mode": "adversarial_and_mc_check",
+      "runsExecuted": 100,
+      "adversarialProbesExecuted": 36,
+      "hardInvariantViolations": 0,
+      "criticalAdversarialFailures": 0,
+      "softConstraintFailures": 1,
+      "clusters": [
+        {
+          "clusterId": "soft_novice_win_rate_15_65",
+          "category": "soft_constraint",
+          "severity": "Medium",
+          "count": 1,
+          "representative": {
+            "seed": 3500,
+            "details": "Novice win rate within [15%, 65%]: observed 0 vs target 15%..65%"
+          },
+          "rootCauseVerified": "Design band outside target interval; candidate tuning logged by GameBalancer.",
+          "reproducedDeterministically": true
+        }
+      ],
+      "actionsTaken": [
+        "Executed 100 Monte Carlo runs (baseSeed=3500) and 36 adversarial probes.",
+        "Evaluated 12 Design Oracle metrics (completionRate=80%, softlockRate=0%).",
+        "Clustered [Medium] soft_novice_win_rate_15_65 (count=1): Design band outside target interval; candidate tuning logged by GameBalancer."
+      ],
+      "passedGate": true
+    },
+    {
+      "round": 3,
+      "mode": "new_seed_regression",
+      "runsExecuted": 120,
+      "adversarialProbesExecuted": 36,
+      "hardInvariantViolations": 0,
+      "criticalAdversarialFailures": 0,
+      "softConstraintFailures": 0,
+      "clusters": [],
+      "actionsTaken": [
+        "Executed 120 Monte Carlo runs (baseSeed=6000) and 36 adversarial probes.",
+        "Evaluated 12 Design Oracle metrics (completionRate=82.5%, softlockRate=0%).",
+        "Zero hard invariants, critical adversarial exploits, or soft constraint deviations detected."
+      ],
+      "passedGate": true
+    }
+  ]
+}

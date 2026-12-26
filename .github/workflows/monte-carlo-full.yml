@@ -1,0 +1,54 @@
+name: Full Monte Carlo & Design Oracle Suite
+
+on:
+  workflow_dispatch:
+    inputs:
+      runs:
+        description: 'Number of Monte Carlo runs (>= 1000)'
+        required: false
+        default: '1200'
+      workers:
+        description: 'Worker threads count'
+        required: false
+        default: '4'
+  schedule:
+    - cron: '0 3 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  monte-carlo-full:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Run full Monte Carlo simulation (>= 1000 runs)
+        run: npm run sim:mc -- --runs=${{ inputs.runs || '1200' }} --workers=${{ inputs.workers || '4' }}
+
+      - name: Run Adversarial Testing Suite
+        run: npm run sim:adversarial
+
+      - name: Run Bounded Auto-Repair Audit
+        run: npm run sim:repair
+
+      - name: Upload Monte Carlo & Design Oracle reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ashen-oath-monte-carlo-reports
+          path: reports/
+          retention-days: 90
